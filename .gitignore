@@ -1,0 +1,20 @@
+# Bỏ qua thư mục tạm và file sinh ra khi chạy Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.xpr
+*.jou
+*.log
+*.str
+.Xil/
+
+# Bỏ qua các file trung gian của IP Core (giữ lại .xci)
+*.veo
+*.vho
+*.xml
+*.dcp
+*.bit
+*.bin
